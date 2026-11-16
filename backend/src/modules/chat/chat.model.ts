@@ -1,3 +1,4 @@
+import { decodeBase64 } from "bcryptjs";
 import mongoose, { model, Schema, Types } from "mongoose";
 
 export interface IReaction {
@@ -112,3 +113,4 @@ const ChatSchema = new Schema(
 const Chat = model<IChat>("Chat", ChatSchema);
 
 export default Chat;
+

@@ -434,7 +434,8 @@ const changePassword = asyncHandler(
 // TOGGLE USER ADMIN
 const toggleAdminStatus = asyncHandler(
   async (req: Request, res: Response): Promise<void> => {
-    const user = await User.findById(req.params.userId);
+    const userId = req.params.userId;
+    const user = await User.findById(userId);
     if (!user) {
       res.status(404).json({
         success: false,
@@ -443,8 +444,16 @@ const toggleAdminStatus = asyncHandler(
       });
       return;
     }
-    user.role = user.role === "Admin" ? "User" : "Admin";
-    await user.save();
+    const newRole = user.role === "Admin" ? "User" : "Admin";
+    const updatedUser = await User.findByIdAndUpdate(
+      userId,
+      {
+        $set: {
+          role: newRole,
+        },
+      },
+      { returnDocument: "after", runValidators: true },
+    );
     res.status(200).json({
       success: true,
       message: "Request processed successfully",

@@ -2,7 +2,6 @@ import express, { type Request, type Response } from "express";
 import asyncHandler from "express-async-handler";
 import bcrypt from "bcryptjs";
 import jwt from "jsonwebtoken";
-import nodemailer from "nodemailer";
 import {
   validateRegisterUser,
   User,
@@ -16,7 +15,6 @@ import {
   generateResetPasswordEmailHtml,
   sendEmail,
 } from "../../config/Email.js";
-import { sendError } from "../../middlewares/errors.js";
 
 // REGISTER USER
 const register = asyncHandler(
@@ -98,7 +96,7 @@ const register = asyncHandler(
 
     res.cookie("refreshToken", refreshToken, {
       httpOnly: true,
-      secure: process.env.NODE_ENV === "production",
+      secure: process.env.ENV === "production",
       sameSite: "strict",
       maxAge: 7 * 24 * 60 * 60 * 1000,
     });
