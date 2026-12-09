@@ -76,15 +76,18 @@
 
 :root {
   /* Semantic Variables  */
-  --bg-primary: oklch(0.985 0.004 240);
-  --bg-secondary: oklch(1 0 0);
-  --text-primary: oklch(0.15 0.01 240);
-  --text-primary2: #fff;
-  --text-secondary: oklch(0.45 0.015 240);
-  --border-primary: oklch(0.91 0.006 240);
-  --primary: oklch(0.51 0.22 286);
-  --primary-hover: oklch(0.44 0.2 286);
-  --ring-primary: oklch(0.51 0.22 286 / 40%);
+  --bg-primary: oklch(0.985 0.008 320);
+  --bg-secondary: oklch(0.96 0.015 320);
+  --bg-tertiary: oklch(0.925 0.022 320);
+
+  --text-primary: oklch(0.22 0.035 315);
+  --text-secondary: oklch(0.48 0.025 315);
+
+  --border-primary: oklch(0.86 0.025 315 / 80%);
+
+  --primary: oklch(0.62 0.18 25);
+  --primary-hover: oklch(0.55 0.19 25);
+  --ring-primary: oklch(0.62 0.18 25 / 35%);
   --text-error: #e24b4a;
 
   /* Shadcn Colors */
