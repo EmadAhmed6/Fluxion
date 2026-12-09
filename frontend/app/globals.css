@@ -36,7 +36,6 @@
   --color-destructive: var(--destructive);
   --color-destructive-foreground: var(--destructive-foreground);
 
-
   --font-sans: var(--font-sans);
   --font-heading: var(--font-sans);
 
@@ -116,14 +115,18 @@
 
 .dark {
   /* Semantic Variables - Dark Mode */
-  --bg-primary: oklch(0.06 0.005 240);
-  --bg-secondary: oklch(0.1 0.008 240);
-  --text-primary: oklch(0.98 0.005 240);
-  --text-secondary: oklch(0.7 0.01 240);
-  --border-primary: oklch(0.16 0.01 240 / 70%);
-  --primary: oklch(0.62 0.22 286);
-  --primary-hover: oklch(0.55 0.2 286);
-  --ring-primary: oklch(0.62 0.22 286 / 50%);
+  --bg-primary: oklch(0.17 0.025 315);
+  --bg-secondary: oklch(0.22 0.03 315);
+  --bg-tertiary: oklch(0.28 0.035 315);
+
+  --text-primary: oklch(0.96 0.01 320);
+  --text-secondary: oklch(0.74 0.025 315);
+
+  --border-primary: oklch(0.37 0.035 315 / 70%);
+
+  --primary: oklch(0.75 0.17 25);
+  --primary-hover: oklch(0.67 0.18 25);
+  --ring-primary: oklch(0.75 0.17 25 / 40%);
 
   /* Shadcn dark */
   --background: var(--bg-primary);
